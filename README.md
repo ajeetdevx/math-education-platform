@@ -4,7 +4,7 @@ Complete Mathematics Learning Platform
 
 MathVerse Pro is a modern mathematics learning platform designed to help students learn Mathematics from Basic to Advanced levels.
 
-🌐 Live Website: https://ajit000000547.github.io/math-education-platform/
+🌐 Live Website: https://ajeetbuild.github.io/math-education-platform/
 
 ---
 
